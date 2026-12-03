@@ -1,5 +1,8 @@
 # OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation
 
+> [!IMPORTANT]
+> **Repository moved.** OpenFlyV2 (AeroBrain) is now maintained under the IPEC organization at [SHAILAB-IPEC/OpenFlyV2](https://github.com/SHAILAB-IPEC/OpenFlyV2). Please use the new repository for the latest code, documentation, and release updates. The [OpenFlyV2-130K dataset](https://huggingface.co/datasets/IPEC-COMMUNITY/AeroBrain) is now hosted under IPEC on Hugging Face.
+
 <p align="center">
   <a href="https://arxiv.org/pdf/2610.39287"><img src="assets/buttons/paper-title-only.svg" alt="Read the Paper" width="192" height="58"></a>&nbsp;
   <a href="https://ideal-ljl.github.io/AeroBrain/"><img src="assets/buttons/project-title-only.svg" alt="Project Page" width="192" height="58"></a>&nbsp;
